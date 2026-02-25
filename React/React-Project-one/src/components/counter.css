@@ -1,0 +1,13 @@
+.counter-container{
+    background-color: antiquewhite;
+    font-size: 50px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+    align-items: center;
+    color:black;
+    margin: 1rem;
+
+}
